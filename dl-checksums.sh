@@ -46,4 +46,6 @@ dl_ver() {
     dl "$ver" "$lhashes" windows amd64 .exe
 }
 
-dl_ver "${1:-0.38.0}"
+for v in "${@:-0.38.1}"; do
+    dl_ver "$v"
+done

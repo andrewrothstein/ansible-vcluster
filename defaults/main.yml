@@ -1,6 +1,6 @@
 ---
 # defaults file for vcluster
-vcluster_ver: 0.38.0
+vcluster_ver: 0.38.1
 vcluster_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -1612,6 +1612,30 @@ vcluster_checksums:
     linux-arm64: sha256:261f296c1612b32db9a7ea9bf593ad4ed9fa909e98f0f7b3d9aa1f3cf03a8b39
     # https://github.com/loft-sh/vcluster/releases/download/v0.37.7/vcluster-windows-amd64.exe
     windows-amd64: sha256:abe28b7bfc749b13848db864659ba14c5d0ee544a4f3c62ad2df99bb45c98514
+  # https://github.com/loft-sh/vcluster/releases/download/v0.37.8/checksums.txt
+  '0.37.8':
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.8/vcluster-darwin-amd64
+    darwin-amd64: sha256:40cd4611f8ba64128a33578155b23d3b58726514a6640302fc2781a8cd3f5e42
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.8/vcluster-darwin-arm64
+    darwin-arm64: sha256:90cc9e9cb20e24fb170c560b90a870915d72670ba2bc2ac30940184718ee2fc5
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.8/vcluster-linux-amd64
+    linux-amd64: sha256:0e1e13e8e9ac99ecb43dc2dd744179b5016f2b21b8e0ac629e6a7a4874cc85f6
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.8/vcluster-linux-arm64
+    linux-arm64: sha256:273a7ac89642fa7f805a259d7c007751149a782299c0afeb173ef020f32cf9bc
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.8/vcluster-windows-amd64.exe
+    windows-amd64: sha256:dc76edf05dc3247e5e4e8e18602f45eb6f9f4d98146dbb6ff2ed8ca0b971ca14
+  # https://github.com/loft-sh/vcluster/releases/download/v0.37.9/checksums.txt
+  '0.37.9':
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.9/vcluster-darwin-amd64
+    darwin-amd64: sha256:24851c85e69e8373f2cd2e6f3355cc32e188ed83da14db24a14afd992c2c37cd
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.9/vcluster-darwin-arm64
+    darwin-arm64: sha256:ec20d5b5bf3a4a85437273138c926de2b8225f18cd26518badb69a51cc091ea6
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.9/vcluster-linux-amd64
+    linux-amd64: sha256:b3c6bf94daf5de6601aaed93e9be5eba9e315de5a918a983453156846c074708
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.9/vcluster-linux-arm64
+    linux-arm64: sha256:e80a20ce8cff907385f81adcc45a23ede8a792e0e7fff9a4a1239d4460c8a745
+    # https://github.com/loft-sh/vcluster/releases/download/v0.37.9/vcluster-windows-amd64.exe
+    windows-amd64: sha256:ff514e2c1dd87803da968a380a35eb2ca1fdfa2a32a8af0241fa5c4261801102
   # https://github.com/loft-sh/vcluster/releases/download/v0.38.0/checksums.txt
   '0.38.0':
     # https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-darwin-amd64
@@ -1624,3 +1648,15 @@ vcluster_checksums:
     linux-arm64: sha256:84dd7a34b10d44c28bf48989c607e3bcb434042ca18bd62788f844f459d091d4
     # https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-windows-amd64.exe
     windows-amd64: sha256:99ed6f02d3c9503cc08712d28f88cc2fe9bd1845e39ff2704b4b446f7e049309
+  # https://github.com/loft-sh/vcluster/releases/download/v0.38.1/checksums.txt
+  '0.38.1':
+    # https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-darwin-amd64
+    darwin-amd64: sha256:06d25875465330ba2245c215b042e81b70f3a88a4e4e6e305d9d96da57fd2379
+    # https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-darwin-arm64
+    darwin-arm64: sha256:848931786b82403a386d3cd7906c70af4e13b081ec8b61270dd57fa86619b556
+    # https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-linux-amd64
+    linux-amd64: sha256:11d99017c97bf84afa276c36a6ae7c74a11ee94c93ba2f40993248a24bf50ac3
+    # https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-linux-arm64
+    linux-arm64: sha256:44a4b6cd7f90cfa61d0c51f5b062b17b63da3064950cef8ec26e6983786be69e
+    # https://github.com/loft-sh/vcluster/releases/download/v0.38.1/vcluster-windows-amd64.exe
+    windows-amd64: sha256:49e32f4816cdcbfbf66de026368b36cc7179ae958ee1dcf9d6036403b5fed99a
